@@ -25,6 +25,9 @@ KKIUM 은 흩어진 경험을 한곳으로 모아 AI와 함께 공고와의 매�
 
 ## 프로젝트 구성
 
+### 프론트엔드 아키텍처 
+<img width="1920" height="1080" alt="프론트엔드 아키텍처" src="https://github.com/user-attachments/assets/65559f12-162a-4593-87dc-4c8e7c36a118" />
+
 ### 기술 스택
 
 | 구분 | 기술 |
